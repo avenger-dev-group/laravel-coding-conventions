@@ -524,10 +524,7 @@ $user->create($request->validated());
 更优的写法:
 
 ```php
-public function __construct(User $user)
-{
-    $this->user = $user;
-}
+public function __construct(protected User $user) {}
 
 ...
 
